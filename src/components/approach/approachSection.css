@@ -1,0 +1,35 @@
+.panel-container {
+  position: relative;
+  width: 100%;
+  /* height: 300vh; */
+  /* overflow: hidden; */
+  z-index: 15;
+  transform: translateY(-200px);
+}
+
+.panel {
+  /* REMOVE position: sticky; */
+  position: relative; 
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* gap: -100rem; */
+  overflow: hidden;
+  /* transform-origin: center center; */
+    /* transition: transform 0.4s ease; */
+}
+
+.panel img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  scale: 1.02;
+  object-fit: cover;
+  /* transition: transform 0.4s ease; */
+}
+
+.panel-1 { z-index: 1; }
+.panel-2 { z-index: 2; transform: translateY(-400px);}
+.panel-3 { z-index: 3; transform: translateY(-400px); }

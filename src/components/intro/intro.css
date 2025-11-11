@@ -1,0 +1,55 @@
+/* --- Intro Container Base --- */
+.intro-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* full viewport */
+  overflow: hidden;
+  background: #000; /* fallback in case image fails */
+  z-index: 9999;
+}
+
+/* --- Section Wrapper --- */
+.intro-section {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* --- Background Image --- */
+.intro-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fill viewport without distortion */
+  z-index: 1;
+  opacity: 1;
+}
+
+.intro-mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+  pointer-events: none; /* allow clicks to pass through if needed */
+  mix-blend-mode: normal; /* change to multiply/screen/overlay for artistic effects */
+  opacity: 1; /* you can animate this to reveal the bg */
+  transition: opacity 1s ease-in-out;
+}
+
+
+/* --- Responsive Tweaks --- */
+@media (max-width: 768px) {
+  .intro-container {
+    height: 100vh;
+  }
+
+  .intro-bg,
+  .intro-mask {
+    object-fit: cover;
+  }
+}

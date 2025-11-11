@@ -1,0 +1,293 @@
+/* Existing styles (unchanged) */
+.tunnel-section {
+  position: relative;
+  width: 100%;
+  
+  /* height: 100vh; */
+  /* height: 100%; */
+  /* height: 380vh; */
+  /* overflow: hidden; */
+}
+
+.tunnel-image {
+  position: relative;
+  width: 100%;
+  z-index: 5;
+  transform: translateY(-600px);
+}
+
+.jar {
+  position: relative;
+  display: inline-block;
+  transform: translateY(-1550px) translateX(710px);
+  z-index: 11;
+}
+
+.jar-image {
+  position: relative;
+  display: inline-block;
+  z-index: 13;
+  overflow: visible;
+}
+.jar-glow {
+  position: absolute;
+  top: 70%;
+  left: 55%;
+  width: 250px;
+  height: 250px;
+  transform: translate(-50%, -50%) translateY(-1550px) translateX(710px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 170, 255, 0.45) 0%, rgba(255, 255, 255, 0) 70%);
+  box-shadow: 0 0 60px 30px rgba(8, 113, 211, 0.4);
+  opacity: 0;
+  z-index: 13;
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+/* ✨ New glowing blob inside the jar */
+.glow-blob {
+  position: absolute;
+  top: 70%;
+  left: 54%;
+  width: 200px;
+  height: 200px;
+  transform: translate(-50%, -50%) translateY(-1550px) translateX(710px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.8) 0%, rgba(0, 80, 255, 0.2) 70%);
+  box-shadow: 0 0 60px 30px rgba(0, 160, 255, 0.4);
+  opacity: 0;
+  filter: blur(8px);
+  pointer-events: none;
+  z-index: 12;
+  /* scale: 1.; */
+}
+
+
+.cloud-images{
+  /* height: 200vh; */
+}
+
+.back-cloud{
+  position: relative;
+  width: 100%;
+  transform: translateY(-1800px);
+  z-index: 12;
+}
+
+.front-cloud{
+  position: relative;
+  width: 100%;
+  scale: 1.05;
+  z-index: 14;
+  transform: translateY(-2350px);
+}
+
+/* --- SHOWCASE CONTAINER --- */
+.showcase-container {
+  position: relative;
+  width: 100%;
+  z-index: 20;
+  transform: translateY(-6000px); /* adjust vertically to match cloud placement */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8rem;
+  padding: 4rem 2rem;
+  scale: 1.05;
+}
+
+/* --- EACH CARD --- */
+.showcase-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10rem;
+  width: 80%;
+  max-width: 1100px;
+  position: relative;
+  z-index: 22;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.showcase-card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.showcase-card:hover {
+  transform: translateY(-10px);
+  filter: brightness(1.1);
+}
+
+/* --- IMAGE SECTION --- */
+.showcase-image-wrapper {
+  position: relative;
+  flex: 1;
+  max-width: 500px;
+  border-radius: 25px;
+  overflow: hidden;
+  transform: rotate(-3deg);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.showcase-card:nth-child(even) .showcase-image-wrapper {
+  transform: rotate(3deg);
+}
+
+.showcase-card:hover .showcase-image-wrapper {
+  transform: rotate(0deg) scale(1.03);
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.5);
+}
+
+.showcase-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 0; /* rely on parent for rounded edges */
+}
+
+/* --- PLAY BUTTON --- */
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70px;
+  transform: translate(-50%, -50%);
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.showcase-card:hover .play-button {
+  opacity: 1;
+}
+
+/* --- BACK SHADOW BEHIND VIDEO --- */
+.back-shadow {
+  position: absolute;
+  width: 80%;
+  top: -50px;
+  left: 150px;
+  opacity: 0.6;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* --- DECORATIVE ELEMENTS (birds, shapes, dots) --- */
+.decor-style {
+  position: absolute;
+  width: 60px;
+  bottom: 350px;
+  right: 200px;
+  opacity: 0.85;
+  animation: floaty 5s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes floaty {
+  from {
+    transform: translateY(0) rotate(0deg);
+  }
+  to {
+    transform: translateY(-12px) rotate(6deg);
+  }
+}
+
+/* --- INFO SECTION (TEXT + LOGO + BUTTON) --- */
+.showcase-info {
+  flex: 1;
+  position: relative;
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  --glow-opacity: 0;
+}
+
+/* Glowing circular backdrop */
+.showcase-info::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 500px;
+  height: 500px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(0, 195, 255, calc(var(--glow-opacity) * 0.4)) 0%,
+    rgba(0, 0, 0, 0) 70%
+  );
+  z-index: -1;
+  filter: blur(30px);
+  transition: var(--glow-opacity) 0.3s ease;
+}
+
+/* Logo / Company name area */
+.shadow-wrapper {
+  margin-bottom: 1.5rem;
+}
+
+.company-logo {
+  width: 160px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+/* Description */
+.description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 400px;
+  margin: 0 auto 1.5rem;
+}
+
+/* Button */
+.discover-btn {
+  background: linear-gradient(135deg, #00bfff, #0066ff);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 0.7rem 1.8rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(0, 153, 255, 0.4);
+  transition:  0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.discover-btn:hover {
+  background: linear-gradient(135deg, #00ccff, #0099ff);
+  transform: translateY(-3px);
+  box-shadow: 0 0 40px rgba(0, 204, 255, 0.7);
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 1024px) {
+  .showcase-card {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .showcase-card:nth-child(even) {
+    flex-direction: column;
+  }
+
+  .showcase-info::before {
+    width: 340px;
+    height: 340px;
+  }
+
+  .showcase-image-wrapper {
+    max-width: 90%;
+    transform: none;
+  }
+
+  .description {
+    max-width: 320px;
+  }
+}
+z
