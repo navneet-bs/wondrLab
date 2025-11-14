@@ -1,0 +1,304 @@
+/* ---------------------- */
+/* FOOTER BASE */
+/* ---------------------- */
+.footer {
+  position: relative;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  z-index: 12
+}
+
+/* Gradient Wrapper */
+.footer-wrapper {
+  background: linear-gradient(to bottom, #0E3242, #000);
+  color: #fff;
+  padding: 40px 100px;
+  position: relative;
+  z-index: 16;
+}
+
+/* ---------------------- */
+/* MOUNTAIN IMAGE */
+/* ---------------------- */
+.mountain-img {
+  width: 100%;
+  position: relative;
+  /* bottom: 188%; */
+  pointer-events: none;
+  user-select: none;
+  transform: translateY(10px);
+}
+
+.mountain-img img {
+  width: 100%;
+  display: block;
+}
+
+/* ---------------------- */
+/* GRID CONTAINER */
+/* ---------------------- */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: clamp(24px, 4vw, 40px);
+  margin: 0 auto;
+  padding: 50px;
+}
+
+/* ---------------------- */
+/* LEFT SECTION */
+/* ---------------------- */
+.footer-left-part {
+  display: flex;
+  flex-wrap: wrap;
+  /* gap: clamp(40px, 10vw, 140px); */
+
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 50%;
+}
+
+.footer-logo {
+  width: clamp(100px, 20vw, 130px);
+}
+
+.tagline {
+  font-size: clamp(13px, 2vw, 15px);
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+/* ---------------------- */
+/* NAVIGATION */
+/* ---------------------- */
+.footer-nav h4,
+.footer-block h4 {
+  font-size: clamp(15px, 2.5vw, 17px);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.footer-nav-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-nav-list li {
+  font-size: clamp(13px, 1.8vw, 15px);
+  opacity: 0.8;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.footer-nav-list li:hover {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+/* Touch-friendly targets */
+@media (hover: none) {
+  .footer-nav-list li {
+    padding: 6px 0;
+    min-height: 42px;
+  }
+}
+
+/* ---------------------- */
+/* HEADQUARTERS GRID */
+/* ---------------------- */
+.headquater-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(12px, 2vw, 16px);
+  width: 100%;
+}
+
+.footer-block p {
+  font-size: clamp(13px, 1.8vw, 15px);
+  line-height: 1.6;
+  opacity: 0.85;
+  margin: 0;
+  width: 100%;
+}
+
+/* ---------------------- */
+/* BOTTOM BAR */
+/* ---------------------- */
+.footer-bottom {
+  margin-top: clamp(30px, 6vw, 60px);
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: clamp(16px, 3vw, 24px);
+  text-align: left;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: clamp(12px, 1.6vw, 14px);
+  opacity: 0.8;
+}
+
+/* Privacy Link */
+.privacy {
+  font-size: clamp(12px, 1.6vw, 14px);
+  cursor: pointer;
+  opacity: 0.8;
+  text-decoration: underline;
+  transition: opacity 0.2s ease;
+}
+
+.privacy:hover {
+  opacity: 1;
+}
+
+/* ---------------------- */
+/* SOCIAL ICONS */
+/* ---------------------- */
+.footer-icons {
+  display: flex;
+  gap: clamp(8px, 2vw, 14px);
+  align-items: center;
+}
+
+.footer-icons img {
+  width: clamp(20px, 3vw, 24px);
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.footer-icons img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* Touch Friendly */
+@media (hover: none) {
+  .footer-icons img {
+    padding: 8px;
+    margin: -8px;
+  }
+}
+
+/* ---------------------- */
+/* RESPONSIVENESS */
+/* ---------------------- */
+
+/* Tablet (<900px) */
+@media (max-width: 900px) {
+  .footer-left-part {
+    gap: 40px;
+  }
+
+  .headquater-info {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Mobile (<600px) */
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-left-part {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .headquater-info {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .footer-icons {
+    justify-content: center;
+  }
+}
+
+/* Small Mobile (<450px) */
+@media (max-width: 450px) {
+  .footer-wrapper {
+    padding: 14px;
+  }
+
+  .footer-bottom {
+    margin-top: 24px;
+    padding-top: 18px;
+  }
+  .footer-nav ul{
+    gap: 0;
+    /* gap: -2rem; */
+  }
+  .footer-left {
+    width: 100%;
+  }
+}
+
+/* ---------------------- */
+/* REDUCED MOTION */
+/* ---------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .footer-icons img,
+  .footer-nav-list li,
+  .privacy {
+    transition: none;
+  }
+}
+
+/* ---------------------- */
+/* HIGH CONTRAST */
+/* ---------------------- */
+@media (prefers-contrast: high) {
+  .footer,
+  .footer-wrapper {
+    border-top: 2px solid #fff;
+  }
+
+  .tagline,
+  .footer-block p,
+  .footer-bottom p {
+    opacity: 1;
+  }
+}
+
+/* ---------------------- */
+/* PRINT */
+/* ---------------------- */
+@media print {
+  .footer-wrapper {
+    background: #fff;
+    color: #000;
+  }
+
+  .footer-icons,
+  .privacy,
+  .mountain-img {
+    display: none;
+  }
+}
+
+
+a{
+    text-decoration: none;
+}
+

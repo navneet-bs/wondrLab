@@ -1,0 +1,75 @@
+
+/* QuarterlySection.css */
+.ec-container {
+  background: #0c0d10;
+  color: #9bb9e9;
+  padding: 40px;
+  font-family: "Inter", sans-serif;
+}
+
+.ec-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.ec-year-tabs span {
+  margin-right: 25px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.2s ease;
+}
+
+.ec-year-tabs span:hover {
+  opacity: 1;
+}
+
+.ec-section {
+  margin-top: 80px;
+}
+
+.ec-subtitle {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.ec-year-label {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.ec-quarter-list {
+  border-top: 1px solid #333;
+}
+
+.ec-quarter-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #222;
+}
+
+.ec-quarter-name {
+  font-size: 22px;
+  color: #9bb9e9;
+}
+
+.ec-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.ec-icon-btn {
+  background: #181a1d;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #c5c5c5;
+  transition: 0.2s ease;
+}
+
+.ec-icon-btn:hover {
+  background: #222;
+}

@@ -9,6 +9,7 @@ import AboutSection from './components/about/aboutSection.jsx';
 import TunnelSection from './components/tunnel/tunnelSection.jsx';
 import ApproachSection from './components/approach/approachSection.jsx';
 import IntroLoader from './components/intro/intro.jsx';
+import Footer from './components/footer/Footer.jsx';
 // import './app.css';
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
@@ -75,6 +76,7 @@ const App = () => {
   }, [aboutVisible]);
 
   return (
+    
     <div className="smooth-wrapper">
       <div className="smooth-content">
         <div className="intro">
@@ -88,6 +90,7 @@ const App = () => {
 
       <TunnelSection />
       <ApproachSection/>
+      <Footer/>
        {/* <TunnelSection /> */}
       {/* <ApproachSection/> */}
       {/* <IntroLoader/> */}

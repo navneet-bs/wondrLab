@@ -43,12 +43,13 @@ const StickyParallax = () => {
     ScrollTrigger.create({
       trigger: panels[2],
       start: "top 35%",
-      endTrigger: panels[2],
+      endTrigger: container,
       end: "bottom bottom",
       pin: true,
       pinSpacing: false,
       scrub: true,
     });
+    
 
     // ✅ Cleanup on unmount
     return () => {
@@ -60,44 +61,49 @@ const StickyParallax = () => {
     <div className="panel-container">
       <section className="panel panel-1">
         <img src={cloud1} alt="Cloud 1" />
-         <div className="panel-content">
-          <div className="tag">Our Approach</div>
-          <h2>Awareness that sparks curiosity</h2>
-          <p>
-            Through immersive storytelling, precision media, and intelligent targeting, 
-            brands begin to glow in the minds of audiences. The first spark is carefully lit, 
-            drawing people in with a sense of wonder and possibility.
-          </p>
-        </div>
+        <div className="panel-content">
+        <div className="label-pill">Our Approach</div>
+        <h2>Conversion that completes the spell</h2>
+        <p>
+          At the moment of decision, every element aligns. Seamless interactions,
+          guided paths, and data-powered precision lead audiences from inspiration
+          to action, turning meaningful engagement into measurable impact.
+        </p>
+      </div>
+
       </section>
 
       <section className="panel panel-2">
         <img src={cloud2} alt="Cloud 2" />
         <div className="panel-content">
-          <div className="tag">Our Approach</div>
-          <h2>Awareness that sparks curiosity</h2>
-          <p>
-            Through immersive storytelling, precision media, and intelligent targeting, 
-            brands begin to glow in the minds of audiences. The first spark is carefully lit, 
-            drawing people in with a sense of wonder and possibility.
-          </p>
-        </div>
+        <div className="label-pill">Our Approach</div>
+        <h2>Conversion that completes the spell</h2>
+        <p>
+          At the moment of decision, every element aligns. Seamless interactions,
+          guided paths, and data-powered precision lead audiences from inspiration
+          to action, turning meaningful engagement into measurable impact.
+        </p>
+      </div>
+
       </section>
 
       <section className="panel panel-3">
         <img src={cloud3} alt="Cloud 3" />
-        <div className="panel-content">
-          <div className="tag">Our Approach</div>
-          <h2>Awareness that sparks curiosity</h2>
-          <p>
-            Through immersive storytelling, precision media, and intelligent targeting, 
-            brands begin to glow in the minds of audiences. The first spark is carefully lit, 
-            drawing people in with a sense of wonder and possibility.
-          </p>
-        </div>
+       <div className="panel-content">
+        <div className="label-pill">Our Approach</div>
+        <h2>Conversion that completes the spell</h2>
+        <p>
+          At the moment of decision, every element aligns. Seamless interactions,
+          guided paths, and data-powered precision lead audiences from inspiration
+          to action, turning meaningful engagement into measurable impact.
+        </p>
+      </div>
+
       </section>
     </div>
   );
 };
 
 export default StickyParallax;
+
+
