@@ -1,0 +1,54 @@
+.map-section {
+  height: 300vh; /* Scroll space for footsteps */
+  position: relative;
+}
+
+/* MAP stays FIXED on screen while scrolling */
+.map-image {
+  position: fixed; /* ← THIS IS THE KEY FIX */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh; 
+  z-index: 1;
+}
+
+.map-image img {
+  width: 100%;
+  /* height: 100%; */
+  object-fit: fit; 
+  display: block;
+}
+
+/* FOOTSTEPS over map */
+.footsteps-container {
+  position: fixed; /* Also fixed so they stay with map */
+  transform: translateY(6vw) translateX(-1vw);
+    /* scale: 1.1; */
+  width: 00vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 2;
+  transform: rotate(10deg);
+}
+
+/* PATH overlay */
+.path-svg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 130vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Footstep */
+.footstep {
+  position: absolute;
+  /* object-fit: cover; */
+  width: 35px;
+  opacity: 0;
+  /* transform: translate(-50%, -50%); */
+  /* filter: brightness(0); */
+}
