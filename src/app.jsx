@@ -8,6 +8,8 @@ import introLoader from './animations/introLoader.jsx';
 import AboutSection from './components/about/aboutSection.jsx';
 import TunnelSection from './components/tunnel/tunnelSection.jsx';
 import ApproachSection from './components/approach/approachSection.jsx';
+import CollectiveSection from './components/collective/collectiveSection.jsx';
+import RevealSection from './components/reveal/revealSection.jsx';
 
 import Footer from './components/footer/Footer.jsx';
 import IntroLoader from './components/introLoader/introLoader.jsx';
@@ -22,27 +24,29 @@ const App = () => {
 
   return (
     
-    // <div className="smooth-wrapper">
-    //   <div className="smooth-content">
-    //   <IntroLoader/>
-    //     {aboutVisible && <AboutSection visible={aboutVisible} />}
+    <div className="smooth-wrapper">
+      <div className="smooth-content">
+      <IntroLoader/>
+        {aboutVisible && <AboutSection visible={aboutVisible} />}
         
-    //   {/* {aboutVisible? <TunnelSection/>: null}
-    //   {aboutVisible? <ApproachSection/>: null} */}
+      {/* {aboutVisible? <TunnelSection/>: null}
+      {aboutVisible? <ApproachSection/>: null} */}
 
-    //   <TunnelSection />
-    //   <ApproachSection/>  
-    //   <Footer/>
-    //    {/* <TunnelSection /> */}
-    //   {/* <ApproachSection/> */}
-    //   {/* <IntroLoader/> */}
+      <TunnelSection />
+      <ApproachSection/>  
+      <CollectiveSection />
+      <RevealSection />
+      <Footer/>
+       {/* <TunnelSection /> */}
+      {/* <ApproachSection/> */}
+      {/* <IntroLoader/> */}
 
-    //   </div>
-    // </div>
-    <>
+      </div>
+    </div>
+    // <>
     
-      <MapScroll/>
-    </>
+    //   <MapScroll/>
+    // </>
   );
 };
 
